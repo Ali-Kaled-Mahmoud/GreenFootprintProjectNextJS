@@ -1,0 +1,36 @@
+.navlink {
+    position: relative;
+    cursor: pointer;
+    font-weight: bold;
+    color: #4b5563;
+    transition: 0.3s;
+}
+
+.navlink:hover {
+    color: #10b981;
+}
+
+.navlink::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -4px;
+    right: 0;
+    background: #10b981;
+    transition: width 0.3s;
+}
+
+.navlink:hover::after {
+    width: 100%;
+}
+
+.navLinksWrapper {
+    left: 0;
+    top: 100%;
+    width: 100%;
+    background-color: inherit;
+    transition: all .5s ease-in;
+    z-index: 100;
+    background-color: rgb(227, 225, 225);
+}
