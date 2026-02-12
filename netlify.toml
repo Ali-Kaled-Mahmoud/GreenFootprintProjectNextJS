@@ -1,0 +1,14 @@
+# إعدادات البناء الأساسية
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+# إضافة الملحق الخاص بـ Next.js لضمان دعم SSR و Server Actions
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
+
+# إعدادات التخزين المؤقت للصور والأصول لزيادة السرعة
+[[headers]]
+  for = "/_next/static/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
